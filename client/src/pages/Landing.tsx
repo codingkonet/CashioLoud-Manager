@@ -66,7 +66,7 @@ export default function Landing() {
               <div className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center">
                 <Wallet className="w-5 h-5 text-primary-foreground" />
               </div>
-              <span className="font-display text-xl font-bold tracking-tight">CashioLOUD</span>
+              <span className="font-display text-xl font-bold tracking-tight">CashioCLOUD</span>
             </Link>
             
             <div className="flex items-center gap-3">
@@ -90,7 +90,7 @@ export default function Landing() {
               <span className="gradient-text"> Finances</span>
             </h1>
             <p className="mt-6 text-lg sm:text-xl text-muted-foreground max-w-2xl mx-auto animate-fade-in-delay-1">
-              CashioLOUD helps you track expenses, manage multiple currencies, and gain insights into your spending habits with beautiful visualizations.
+              CashioCLOUD helps you track expenses, manage multiple currencies, and gain insights into your spending habits with beautiful visualizations.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-delay-2">
               <Link href="/register">
@@ -218,10 +218,10 @@ export default function Landing() {
               <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center">
                 <Wallet className="w-4 h-4 text-primary-foreground" />
               </div>
-              <span className="font-display font-bold">CashioLOUD</span>
+              <span className="font-display font-bold">CashioCLOUD</span>
             </div>
             <p className="text-sm text-muted-foreground">
-              © {new Date().getFullYear()} CashioLOUD. All rights reserved.
+              © {new Date().getFullYear()} CashioCLOUD. All rights reserved.
             </p>
           </div>
         </div>

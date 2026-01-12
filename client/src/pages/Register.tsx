@@ -53,7 +53,7 @@ export default function Register() {
     register(email, password, name);
     toast({
       title: 'Account created!',
-      description: 'Welcome to CashioLOUD. Start tracking your finances.',
+      description: 'Welcome to CashioCLOUD. Start tracking your finances.',
     });
     setLocation('/dashboard');
   };
@@ -67,7 +67,7 @@ export default function Register() {
               <div className="w-9 h-9 rounded-xl bg-primary flex items-center justify-center">
                 <Wallet className="w-5 h-5 text-primary-foreground" />
               </div>
-              <span className="font-display text-xl font-bold tracking-tight">CashioLOUD</span>
+              <span className="font-display text-xl font-bold tracking-tight">CashioCLOUD</span>
             </Link>
           </div>
         </div>

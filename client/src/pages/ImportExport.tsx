@@ -118,7 +118,7 @@ export default function ImportExport() {
     const workbook = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(workbook, worksheet, 'Transactions');
     
-    XLSX.writeFile(workbook, `cashioloud_transactions_${format(new Date(), 'yyyy-MM-dd')}.xlsx`);
+    XLSX.writeFile(workbook, `cashiocloud_transactions_${format(new Date(), 'yyyy-MM-dd')}.xlsx`);
     toast({ title: 'Excel exported', description: `${filtered.length} transactions exported` });
   };
 
@@ -127,7 +127,7 @@ export default function ImportExport() {
     const doc = new jsPDF();
 
     doc.setFontSize(20);
-    doc.text('CashioLOUD Report', 14, 22);
+    doc.text('CashioCLOUD Report', 14, 22);
     
     doc.setFontSize(10);
     doc.setTextColor(100);
@@ -166,7 +166,7 @@ export default function ImportExport() {
       headStyles: { fillColor: [16, 185, 129] }
     });
 
-    doc.save(`cashioloud_report_${format(new Date(), 'yyyy-MM-dd')}.pdf`);
+    doc.save(`cashiocloud_report_${format(new Date(), 'yyyy-MM-dd')}.pdf`);
     toast({ title: 'PDF exported', description: `Report with ${filtered.length} transactions generated` });
   };
 
@@ -194,7 +194,7 @@ export default function ImportExport() {
     const workbook = XLSX.utils.book_new();
     XLSX.utils.book_append_sheet(workbook, worksheet, 'Template');
     
-    XLSX.writeFile(workbook, 'cashioloud_import_template.xlsx');
+    XLSX.writeFile(workbook, 'cashiocloud_import_template.xlsx');
     toast({ title: 'Template downloaded' });
   };
 
